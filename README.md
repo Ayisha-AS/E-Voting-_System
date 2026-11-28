@@ -22,8 +22,13 @@ The Electronic Voting System is a software-based project that aims to make the t
 - Election Result Display
 
 ## 🛠️ Technologies Used
-*Add the programming languages, tools, frameworks, and database used in your project here.*
-
+-Python
+-Database management system
+-Backend web development
+-User authentication
+-Software development
+-HTML
+-CSS
 ## 🚀 Project Workflow
 1. Voter Registration
 2. Voter Login and Authentication
